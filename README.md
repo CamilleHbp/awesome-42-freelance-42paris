@@ -140,6 +140,7 @@ Le nombre de retours possible en cas de definition d'une charte graphique, etc.
 | [SolidInvoice](https://solidinvoice.co)                          | free                                              |                                                                                   |
 | [Tiime AE](https://www.tiime-ae.fr)                              | free                                              |                                                                                   |
 | [Tripartie](https://tripartie.com/application-freelance-jobbing) | payant (par transaction, en fonction des paliers) | Service de garantie de paiement pour les freelance, à travers un arbitrage neutre |
+| [Toolkit Labs Invoice](https://github.com/YtinuMoc/toolkitlabs-invoice) | free + [licence commerciale (249 EUR)](https://buy.stripe.com/bJeeVea187TScZwb095Ne0k?client_reference_id=42paris-v1) | Générateur facture/reçu PDF navigateur (sans compte). Licence commerciale: marque blanche, 6 modèles, batch CLI illimité. [Démo](https://ytinumoc.github.io/toolkitlabs-invoice/). |
 | [Zervant](https://www.zervant.com)                               | free                                              |                                                                                   |
 | [Zoho Invoice](https://www.zoho.com/invoice)                     | free                                              |                                                                                   |
 
